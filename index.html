@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Abdullah Fawwaz</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .btn-project{
+      display:inline-block;
+      margin-top:15px;
+      padding:10px 20px;
+      background:#3b82f6;
+      border-radius:9999px;
+      transition:.3s;
+    }
+
+    .btn-project:hover{
+      background:#2563eb;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-950 text-white scroll-smooth overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <header class="flex flex-col md:flex-row justify-between items-center p-6 gap-4">
+    <h1 class="text-xl font-bold text-blue-400">
+      MyPortfolio
+    </h1>
+
+    <nav class="flex flex-wrap justify-center gap-4">
+      <a href="#home" class="hover:text-blue-400">Home</a>
+      <a href="#about" class="hover:text-blue-400">About</a>
+      <a href="#projects" class="hover:text-blue-400">Projects</a>
+      <a href="#contact" class="hover:text-blue-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section
+    id="home"
+    class="min-h-screen flex flex-col justify-center items-center text-center px-6"
+  >
+
+    <img
+      src="img/cogan.jpeg"
+      class="rounded-full w-28 h-28 md:w-36 md:h-36 mb-4 border-4 border-blue-500 object-cover"
+      alt="Profile"
+    >
+
+    <h2 class="text-3xl md:text-5xl font-bold">
+      Hi, I'm
+      <span class="text-blue-400">
+        Abdullah Fawwaz
+      </span>
+    </h2>
+
+    <p class="text-gray-400 mt-3 text-sm md:text-lg">
+      Front-End Developer | UI/UX Designer | Dream Builder | progemmer
+    </p>
+
+    <a
+      href="#projects"
+      class="mt-6 px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-full transition"
+    >
+      View My Work
+    </a>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 px-6">
+
+    <h2 class="text-4xl font-bold text-blue-400 text-center mb-12">
+      About Me
+    </h2>
+
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-10">
+
+      <div class="flex-shrink-0">
+        <img
+          src="img/cogan.jpeg"
+          alt="Foto Saya"
+          class="w-56 h-56 md:w-72 md:h-72 object-cover rounded-3xl border-4 border-blue-500 shadow-lg shadow-blue-500/30"
+        >
+      </div>
+
+      <div class="text-center md:text-left">
+
+        <h3 class="text-3xl font-bold mb-4">
+          Abdullah Fawwaz
+        </h3>
+
+        <p class="text-gray-300 text-lg leading-relaxed">
+          My name is Abdullah Fawwaz'i, I am Indonesian people, i was born in Bekasi in 17 january 2010, I am a front-end web developer, 
+          I can make the website more interactive with animation, i have learned Html, Css, and Javascript,
+          tailwind, python oop, django, postgres, boosttrep .i using Visual Studio Code as my Source code, and i use figma as my design tool 
+        </p>
+
+        <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-6">
+
+          <span class="px-4 py-2 bg-blue-500 rounded-full">
+            Frontend
+          </span>
+
+          <span class="px-4 py-2 bg-blue-500 rounded-full">
+            UI/UX
+          </span>
+
+          <span class="px-4 py-2 bg-blue-500 rounded-full">
+            Django
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section class="p-10 text-center">
+
+    <h2 class="text-3xl font-bold text-blue-400 mb-6">
+      Skills
+    </h2>
+
+    <div class="flex justify-center flex-wrap gap-3 px-4">
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        HTML
+      </span>
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        CSS
+      </span>
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        Tailwind
+      </span>
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        Python
+      </span>
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        Django
+      </span>
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        PostgreSQL
+      </span>
+
+      <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">
+        Bootstrap
+      </span>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+      <h2 class="text-4xl font-bold text-center mb-12">
+        My Projects
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Project 1 -->
+        <div class="bg-slate-900 rounded-2xl overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="img/nabiyyuna.jpeg"
+            class="w-full h-56 object-cover"
+            alt=""
+          >
+
+          <div class="p-6">
+
+            <h3 class="text-2xl font-bold">
+              📚 Project Mulazamah
+            </h3>
+
+            <p class="text-slate-400 mt-2">
+              Kumpulan tugas Kitab Nabiyyuna.
+            </p>
+
+            <a href="mulazamah.html" class="btn-project">
+              Lihat Project
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-slate-900 rounded-2xl overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="img/skl perpus.jpeg"
+            class="w-full h-56 object-cover"
+            alt=""
+          >
+
+          <div class="p-6">
+
+            <h3 class="text-2xl font-bold">
+              📖 SKL PERPUSTAKAAN
+            </h3>
+
+            <p class="text-slate-400 mt-2">
+              Sistem perpustakaan berbasis Django.
+            </p>
+
+            <a href="it.html" class="btn-project">
+              Lihat Project
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="p-10 text-center">
+
+    <h2 class="text-3xl font-bold text-blue-400 mb-4">
+      Contact
+    </h2>
+
+    <form class="max-w-md mx-auto space-y-4 px-4">
+
+      <input
+        type="text"
+        placeholder="Name"
+        class="w-full p-3 bg-gray-800 rounded"
+      >
+
+      <input
+        type="email"
+        placeholder="Email"
+        class="w-full p-3 bg-gray-800 rounded"
+      >
+
+      <textarea
+        placeholder="Message"
+        rows="5"
+        class="w-full p-3 bg-gray-800 rounded"
+      ></textarea>
+
+      <button
+        class="w-full bg-blue-500 py-3 rounded hover:bg-blue-600 transition"
+      >
+        Send Message
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-6 text-gray-500">
+    © 2026 Abdullah Fawwaz. All rights reserved.
+  </footer>
+
+</body>
+</html>
